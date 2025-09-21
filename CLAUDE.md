@@ -1,0 +1,5 @@
+- Review Overview.md when thinking through big picture changes.
+- For MVP review Mvp.md
+- we are using nextjs 15
+- we will use tailwindcss
+- we will use shadcnui
